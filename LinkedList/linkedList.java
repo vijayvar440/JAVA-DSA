@@ -12,7 +12,7 @@ public class linkedList {
 
     public static Node head;
     public static Node tail;
-    public static int size =0;;
+    public static int size = 0;
 
     public void addFirst(int data) {
 
@@ -213,7 +213,7 @@ public int recersivSerch(int key){
     return helpera(head , key);
 
 
-    jxjdjx
+    
 };
  
 
