@@ -240,7 +240,7 @@ public int recersivSerch(int key){
 
         // ll.removeLirst();
         // ll.printLL();
-        // System.out.println(size);
+         System.out.println(size);
 
          System.out.println(ll.recersivSerch(3));
          System.out.println(ll.recersivSerch(10));
