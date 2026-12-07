@@ -43,7 +43,7 @@ public class Linkde_list {
 
 
 
-    
+     
 
     // Print Linked List
     public void print() {
@@ -61,6 +61,8 @@ public class Linkde_list {
 
         System.out.println();
     }
+
+    
 
     public static void main(String args[]) {
 
