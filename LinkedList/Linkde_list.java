@@ -1,5 +1,5 @@
 
-public class Linkde_list {
+public class Linkde_list{
 
     public static class Node {
         int data;
@@ -45,41 +45,102 @@ public class Linkde_list {
 
      
 
-    // Print Linked List
-    public void print() {
-        if (head == null) {
-            System.out.println("LL is empty");
-            return;
-        }
+    // // Print Linked List
+    // public void print() {
+    //     if (head == null) {
+    //         System.out.println("LL is empty");
+    //         return;
+    //     }
 
-        Node temp = head;
+    //     Node temp = head;
 
-        while (temp != null) {
-            System.out.print(temp.data + " ");
-            temp = temp.next; // Important step
-        }
+    //     while (temp != null) {
+    //         System.out.print(temp.data + " ");
+    //         temp = temp.next; // Important step
+    //     }
 
-        System.out.println();
-    }
+    //     System.out.println();
+    // }
 
     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    public void printLinkdelist() {
+
+    if (head == null) {
+        System.out.println("LL is empty");
+        return;
+    }
+
+    Node temp = head;
+
+    while (temp != null) {
+        System.out.print(temp.data + " ");
+        temp = temp.next;
+    }
+
+    System.out.println();
+}
+
+
+
+public void add(int idx , int data ){
+    if(idx ==0){
+        addFirst(data);
+        return;
+    }
+    Node newNode = new Node (data);
+    Node temp = head;
+    int  i =  0;
+
+    while( i < idx-1){
+        temp = temp.next;
+        i++;
+    }
+    newNode.next = temp.next;
+    temp.next = newNode;
+}
+
 
     public static void main(String args[]) {
 
         Linkde_list ll = new Linkde_list();
 
-        ll.print();
+        // ll.print();
+        ll.printLinkdelist();
 
         ll.addFirst(2);
-        ll.print();
+        // ll.print();
+        ll.printLinkdelist();
+
 
         ll.addFirst(1);
-        ll.print();
+        //  ll.print();
+        ll.printLinkdelist();
+
 
         ll.addLast(3);
-        ll.print();
+        // ll.print();
+        ll.printLinkdelist();
+
 
         ll.addLast(4);
-        ll.print();
+        // ll.print();
+        ll.printLinkdelist();
+
+        ll.add(2, 10);
+
     }
 }
