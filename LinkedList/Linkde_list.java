@@ -13,10 +13,12 @@ public class Linkde_list{
 
     public static Node head;
     public static Node tail;
+    public static int size;
 
     // Add First
     public void addFirst(int data) {
         Node newNode = new Node(data);
+        size++;
 
         if (head == null) {
             head = tail = newNode;
@@ -30,6 +32,7 @@ public class Linkde_list{
     // Add Last
     public void addLast(int data) {
         Node newNode = new Node(data);
+        size++;
 
         if (head == null) {
             head = tail = newNode;
@@ -97,11 +100,12 @@ public class Linkde_list{
 
 
 public void add(int idx , int data ){
-    if(idx ==0){
+    if(idx == 0){
         addFirst(data);
         return;
     }
     Node newNode = new Node (data);
+    size++;
     Node temp = head;
     int  i =  0;
 
@@ -118,29 +122,24 @@ public void add(int idx , int data ){
 
         Linkde_list ll = new Linkde_list();
 
-        // ll.print();
-        ll.printLinkdelist();
-
+        
         ll.addFirst(2);
-        // ll.print();
-        ll.printLinkdelist();
+       
 
 
         ll.addFirst(1);
-        //  ll.print();
-        ll.printLinkdelist();
+       
 
 
         ll.addLast(3);
-        // ll.print();
-        ll.printLinkdelist();
-
+       
 
         ll.addLast(4);
-        // ll.print();
-        ll.printLinkdelist();
+      
 
         ll.add(2, 10);
+        ll.printLinkdelist();   
+        System.out.println(ll.size);
 
     }
 }
