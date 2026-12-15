@@ -90,7 +90,7 @@ public class Linkde_list{
     Node temp = head;
 
     while (temp != null) {
-        System.out.print(temp.data + " ");
+        System.out.print(temp.data + "=>");
         temp = temp.next;
     }
 
@@ -117,29 +117,43 @@ public void add(int idx , int data ){
     temp.next = newNode;
 }
 
+public int removeFirst(){
+    if(size == 0){
+        System.out.println("LL is empty");
+        return Integer.MIN_VALUE;
+
+    }else if(size == 1){
+        int val = head.data;
+        head = tail = null;
+        size = 0;
+        return val;
+    }
+    int val =  head.data;
+    head = head.next;
+    size --;
+    return val;
+}
+
+
+
 
     public static void main(String args[]) {
 
         Linkde_list ll = new Linkde_list();
+        ll.addFirst(2);
+        ll.addFirst(1);
+        ll.addLast(4);
+        ll.addLast(5);
+        ll.add(2,3);
+
+        ll.removeFirst();
+
+
+        ll.printLinkdelist();
+        System.out.println("Linked list size = "+ll.size);
 
         
-        ll.addFirst(2);
+
        
-
-
-        ll.addFirst(1);
-       
-
-
-        ll.addLast(3);
-       
-
-        ll.addLast(4);
-      
-
-        ll.add(2, 10);
-        ll.printLinkdelist();   
-        System.out.println(ll.size);
-
     }
 }
