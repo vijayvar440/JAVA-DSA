@@ -152,7 +152,7 @@ public void add(int idx , int data ){
 
         ll.printLinkdelist();
 
-        // ll.removeFirst();
+        ll.removeFirst();
 
 
         ll.printLinkdelist();
