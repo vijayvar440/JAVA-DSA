@@ -31,7 +31,7 @@ public class Paiesum {
         if (sum < target) {
             lp++;
         } else {
-            rp--;
+            rp--; 
         }
     }
 
