@@ -117,28 +117,54 @@ public void add(int idx , int data ){
     temp.next = newNode;
 }
 
-// public int removeFirst() {
+public int removeFirst() {
 
-//     if (size == 0) {
-//         System.out.println("LL Is Empty");
-//         return Integer.MIN_VALUE;
-//     }
+    if (size == 0) {
+        System.out.println("LL Is Empty");
+        return Integer.MIN_VALUE;
+    }
 
-//     if (size == 1) {
-//         int val = head.data;
-//         head = tail = null;
-//         size = 0;
-//         return val;
-//     }
+    if (size == 1) {
+        int val = head.data;
+        head = tail = null;
+        size = 0;
+        return val;
+    }
 
-//     int val = head.data;
-//     head = head.next;
-//     size--;
+    int val = head.data;
+    head = head.next;
+    size--;
 
-//     return val;
-// }
+    return val;
+}
+ 
 
 
+public int Removelast(){
+    if(size == 0){
+        System.out.println("LL is Empty");
+        return Integer.MIN_VALUE;
+    }
+    else if( size == 1){
+        int val = head.data;
+        head = tail = null;
+        size=0 ;
+        return val;
+    }
+    Node prev  =  head;
+    for( int i =0; i<size-2;i++){
+        prev  =  prev.next;
+
+
+    }
+
+    int val =  prev.next.data;
+    prev.next  =  null;
+    tail =  prev;
+     size--;
+     return val;
+    
+}
 
 
     public static void main(String args[]) {
@@ -153,7 +179,8 @@ public void add(int idx , int data ){
         ll.printLinkdelist();
 
         ll.removeFirst();
-
+        ll.Removelast();
+ 
 
         ll.printLinkdelist();
         System.out.println("Linked list size = "+ll.size);

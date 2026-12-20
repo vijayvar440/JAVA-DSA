@@ -38,7 +38,7 @@ public class Arrey{
         if(index == -1){
             System.out.println("NPT FOUND");
         }else{
-            System.out.println("Key is found = "+ index);
+            System.out.println("Bigest number is  = "+ index);
         }
     }
 }
