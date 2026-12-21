@@ -167,6 +167,21 @@ public int Removelast(){
 }
 
 
+public int itretiveSerch(int key){
+    int i = 0;
+    
+
+    Node temp  = head;
+    while(temp ! =  null){
+        if(temp.data ==  key){
+            return i;
+        }
+        temp =  temp.next;
+        i++;
+    }
+    return -1;
+}
+
     public static void main(String args[]) {
 
         Linkde_list ll = new Linkde_list();
@@ -185,6 +200,9 @@ public int Removelast(){
         ll.printLinkdelist();
         System.out.println("Linked list size = "+ll.size);
 
+       System.out.println(ll.itretiveSerch(3));
+       System.out.println(ll.itretiveSerch(10));
+        
         
 
        
