@@ -167,20 +167,44 @@ public int Removelast(){
 }
 
 
-public int itretiveSerch(int key){
-    int i = 0;
+// public int recursiveSerch(int key){
+//     Node temp  = head;
+//     int i = 0;
+    
+//     while(temp !=  null){
+
+//         if(temp.data ==  key){
+//             return i;
+//         }
+//         temp =  temp.next;
+//         i++;
+//     }
+//     return -1;
+// }
+
+public int helper(Node head, int key){
+    if(head ==  null){
+        return -1;
+    }
+
+    if(head.data == key){
+        return 0;
+    }
+    int idx = helper(head.next , key);
+
+        if(idx ==  -1){
+            return -1;
+        }
+        return idx+1;
     
 
-    Node temp  = head;
-    while(temp ! =  null){
-        if(temp.data ==  key){
-            return i;
-        }
-        temp =  temp.next;
-        i++;
-    }
-    return -1;
 }
+
+public int recursiveSerch(int key ){
+    return helper(head,key);
+
+}
+
 
     public static void main(String args[]) {
 
@@ -193,15 +217,15 @@ public int itretiveSerch(int key){
 
         ll.printLinkdelist();
 
-        ll.removeFirst();
-        ll.Removelast();
+        // ll.removeFirst();
+        // ll.Removelast();
  
 
         ll.printLinkdelist();
-        System.out.println("Linked list size = "+ll.size);
+        // System.out.println("Linked list size = "+ll.size);
 
-       System.out.println(ll.itretiveSerch(3));
-       System.out.println(ll.itretiveSerch(10));
+       System.out.println(ll.recursiveSerch(3));
+       System.out.println(ll.recursiveSerch(10));
         
         
 
