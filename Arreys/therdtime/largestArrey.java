@@ -1,23 +1,21 @@
 
 public class largestArrey {
+    public static int largestNumber (int arr[]){
+        int largestArrey =  arr[0];
 
-    public static int largestNumber(int number[]) {
-        int lagest =  Integer.MIN_VALUE;
-
-        for(int i = 0; i<number.length;i++){
-            if (lagest<number[i]) {
-                lagest = number[i];
-                
+       for(int i = 0; i < arr.length; i++){
+            if(arr[i] > largestArrey){
+                largestArrey =  arr[i];
             }
         }
-        return lagest;
-
-
+        return largestArrey;
     }
-    public static void main(String[] args) {
-        
-        int arrey[] = {10,20,30,40,50};
-        
-        System.out.println(largestNumber(arrey));
-    }
+   public static void main(String[] args){
+
+    int arrey[] =  {2,3,4,57,8,9,0};
+     
+     System.out.print(largestNumber(arrey));
+   }
+
+    
 }

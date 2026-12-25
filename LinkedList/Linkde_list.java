@@ -190,6 +190,7 @@ public int helper(Node head, int key){
     if(head.data == key){
         return 0;
     }
+
     int idx = helper(head.next , key);
 
         if(idx ==  -1){
@@ -205,6 +206,21 @@ public int recursiveSerch(int key ){
 
 }
 
+
+public void revrses (){
+    Node prev = null;
+    Node curr =  tail =  head;
+    Node next;
+
+    while(curr != null){
+        next  = curr.next;
+        curr.next = prev;
+        prev = curr;
+        curr = next;
+    }
+    head  = prev;
+
+}
 
     public static void main(String args[]) {
 
@@ -224,9 +240,11 @@ public int recursiveSerch(int key ){
         ll.printLinkdelist();
         // System.out.println("Linked list size = "+ll.size);
 
-       System.out.println(ll.recursiveSerch(3));
-       System.out.println(ll.recursiveSerch(10));
+    //    System.out.println(ll.recursiveSerch(3));
+    //    System.out.println(ll.recursiveSerch(10));
         
+        ll.revrses();
+        ll.printLinkdelist();
         
 
        
