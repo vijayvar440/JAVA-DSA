@@ -211,7 +211,7 @@ public void revrses (){
     Node prev = null;
     Node curr =  tail =  head;
     Node next;
-
+2
     while(curr != null){
         next  = curr.next;
         curr.next = prev;
