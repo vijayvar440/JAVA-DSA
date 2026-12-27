@@ -24,7 +24,6 @@ public class Factorial {
     System.out.print(number+ " ");
     Decresing(number-1);
 
-
     
  }
 
@@ -33,9 +32,7 @@ public class Factorial {
     return;
 }
     Increessing(n-1)   ;
-    System.out.println(n);
-
-     
+    System.out.println(n);  
 
  }
 
